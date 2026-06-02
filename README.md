@@ -1,2 +1,3 @@
 # primeiro-versionamento
-A primeira aula de versionamento com portugol Studio no Senai, Curso de Dev Java.
+Essa e a minha primeira modificação de arquivo, sobre desenvolvimento Java.
+vou fazer um comit
